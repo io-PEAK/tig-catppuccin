@@ -132,7 +132,7 @@ If you do not use the tig-theme function, you can load the theme directly from y
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/69-PEAK/catppuccin-tig.git
+git clone https://github.com/io-PEAK/tig-catppuccin.git
 ```
 
 2. Copy the theme file:
